@@ -29,6 +29,11 @@ button{
     font-weight: 600;
 
 }
+p{
+    font-size: 20px;
+    color: #333;
+    font-weight: 500;
+}
 .container{
     max-width: 500px;
     width: 100%;
