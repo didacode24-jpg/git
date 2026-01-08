@@ -21,6 +21,7 @@ function update(){
     }
     else{
         decreaseBtn.disabled = false
+        // count = 0;
 
     }
 }
@@ -38,4 +39,5 @@ decreaseBtn.onclick = ()=>{
 resetBtn.onclick =()=>{
     count = 0;
     countDisplay.textContent = count;
+    container.style.backgroundColor = "rgb(87, 187, 87"
 }
